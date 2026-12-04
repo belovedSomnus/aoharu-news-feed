@@ -1,0 +1,27 @@
+{
+ "version": 1,
+ "generated": "2026-12-04T01:17:33Z",
+ "posts": [
+  {
+   "id": "2026-12-03-stability-test",
+   "title": "Pre-Alpha v0.77: Stability Test",
+   "date": "2026-12-03",
+   "author": "arona",
+   "mood": 3,
+   "category": "update",
+   "pinned": true,
+   "body": "<h>Thank you for helping, Sensei!</>\n\nThis is a short test, one day at most, to make sure everything holds up before launch. Please tell me about any <b>crashes</>, <b>disconnects</>, or missing textures and sounds!\n\nAs a thank you, claim <b>1200 Pyroxene</> below!\n\n<h>What's new</>\n\n  - <b>Koharu's ultimate:</> <i>Death Penalty Revoked!</> Allies near her can't drop below 10% HP. Koharu isn't protected, so keep her safe!\n  - <b>Rio rework:</> her hack, invisibility and ultimate were rebuilt for stability.\n  - <b>FFA and TDM</> can now be played on any map except Millennium Expo.\n  - Abilities and ultimates are <b>locked during the countdown</>.\n  - Fire rate should now be consistent with both tap and hold inputs.\n  - <b>Gacha pity:</> a guaranteed SSR every 100 pulls, and the pick-up at 200.\n  - <b>Sora's shop</> and this <b>News Kiosk</> are now in the lobby.\n  - New <b>Background audio</> option in Settings.\n\n<h>Please try</>\n\n  - FFA and TDM on Trinity, Gehenna and Abydos Resort.\n  - Koharu's ultimate and Rio.\n  - Joining a match that's already in progress.\n\nSee you on the battlefield!",
+   "expires": "2026-12-05"
+  },
+  {
+   "id": "2026-12-02-welcome",
+   "title": "Welcome to Aoharu STRIKERS!",
+   "date": "2026-12-02",
+   "author": "arona",
+   "mood": 5,
+   "category": "notice",
+   "pinned": true,
+   "body": "<h>Hello, Sensei!</>\n\nThis is where Arona and Plana will post <b>updates</>, <b>events</> and <i>maintenance</> notices.\n\n  - Pick a post on the left to read it here.\n  - New posts get a little dot until you open them.\n\nSee you on the battlefield!"
+  }
+ ]
+}
