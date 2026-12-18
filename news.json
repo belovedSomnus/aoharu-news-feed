@@ -1,0 +1,71 @@
+{
+ "version": 1,
+ "generated": "2026-12-18T22:15:45Z",
+ "posts": [
+  {
+   "id": "2026-12-18-v101",
+   "title": "v1.0.1 Patch Notes",
+   "date": "2026-12-18",
+   "author": "arona",
+   "mood": 4,
+   "category": "update",
+   "pinned": true,
+   "body": "<h>Thank you for a great launch, Sensei!</>\n\nHere's our first patch since launch: lots of fixes, a few new settings and a new student look. Please keep telling me about any <b>crashes</> or <b>disconnects</>!\n\nAs a thank you, claim <b>1200 Pyroxene</> below!\n\n<h>New Skin: Yuuka (Poison)</>\n  - She can only be recruited from her <b>rate up banner</>, which runs until <b>Dec 30</>.\n  - She will be added to standard shop rotation and banner after her rate-up period ends.\n  - Art by @Seniona2021 on Twitter\n\n<h>Balance Adjustments</>\n\n  - <b>All students reload 20% faster.</> except for <b>Rio</>, <b>Nonomi</>, and <b>Asuna</>\n  - <b>Hoshino</> and <b>Mine</> shield meters no longer display for enemies\n\n<h>Settings</>\n\n  - <b>Outline Thickness:</> change how thick character outlines are (Settings &gt; Gameplay).\n  - Character-specific meters can now be displayed on Crosshair\n  - Character rendering looks a little cleaner.\n\n<h>Bug Fixes</>\n\n  - Fixed a bug with Atsuko's drone that made it unable to be used.\n  - Atsuko's ability description is now up to date.\n  - Fixed issue where Mine's abilities could not be cancelled.\n  - Fixed the camera resetting right after you spawn which caused it to be attached to your player pawn.\n  - Fixed the Now Playing music popup eating your inputs in menus.\n  - Fixed several skins that looked broken.\n  - Fixed issue where local health bar would display green regardless of chosen team.\n\nSee you on the battlefield!",
+   "expires": "2026-12-25"
+  },
+  {
+   "id": "2026-12-13-v080",
+   "title": "Pre-Alpha v0.80: Stability Test",
+   "date": "2026-12-13",
+   "author": "arona",
+   "mood": 4,
+   "category": "update",
+   "pinned": true,
+   "body": "<h>One last test before launch, Sensei!</>\n\nLaunch is on <b>Dec 16</>, so this is my final check. Please tell me about any <b>crashes</> or <b>disconnects</>!\n\nAs a thank you, claim <b>1200 Pyroxene</> below!\n\n<h>Hoshino</>\n\n  - <b>New ultimate!</> Hoshino plants her feet and unloads a <b>6-shot burst</> from her shotgun.\n  - Each shot does <b>1.5x damage</> and knocks enemies back.\n  - She gains a <b>75 overshield</> that slowly fades after the burst.\n  - Her Guard stays <b>raised</> for the whole burst, but she moves slower and can't roll, reload or swap to her pistol until it ends.\n\n\n<h>Bug Fixes</>\n\n  - Iori's deflected projectiles now have a yellow flash.\n  - Fixed a small issue with the skin preview window\n  - Fixed bug where Hoshino's breach shots sometimes used incorrect VFX\n\nSee you on the battlefield!",
+   "expires": "2026-12-15"
+  },
+  {
+   "id": "2026-12-09-v079",
+   "title": "Pre-Alpha v0.79: Stability Test",
+   "date": "2026-12-09",
+   "author": "arona",
+   "mood": 4,
+   "category": "update",
+   "pinned": true,
+   "body": "<h>Another test, Sensei!</>\n\nThis isn't a content drop or a balance test. We're still checking stability before the Dec 16 launch, so please tell me about any <b>crashes</> or <b>disconnects</>!\n\nAs a thank you, claim <b>1200 Pyroxene</> below!\n\n<h>Iori</>\n\n  - <b>New: Melee.</> Press E while her can is on cooldown to swing her gun. It does a little damage and knockback to anyone it hits.\n  - Time it right to <b>deflect projectiles</> (anything that isn't a bullet or laser)!\n\n<h>Rio</>\n\n  - Her hack (E) is now a <b>tap</> instead of a hold.\n\n<h>Kayoko &amp; Asuna</>\n\n  - Kayoko's <i>Fear Shot</> and Asuna's <i>Found You!</> now have their own tracer colours (purple and red).\n  - Adjusted the shot timing on both of them.\n\n<h>New Skin: Hoshino (Young)</>\n\nAvailable in the shop and the gacha pool!\n\n<h>Cosmetics</>\n\n  - <b>110 new profile titles.</>\n\n<h>Bug Fixes</>\n\n  - Fixed sometimes getting stuck unable to shoot or use abilities after being interrupted.\n\nSee you on the battlefield!",
+   "expires": "2026-12-15"
+  },
+  {
+   "id": "2026-12-03-stability-test",
+   "title": "Pre-Alpha v0.77: Stability Test",
+   "date": "2026-12-03",
+   "author": "arona",
+   "mood": 3,
+   "category": "update",
+   "pinned": true,
+   "body": "<h>Thank you for helping, Sensei!</>\n\nThis is a short test, one day at most, to make sure everything holds up before launch. Please tell me about any <b>crashes</>, <b>disconnects</>, or missing textures and sounds!\n\nAs a thank you, claim <b>1200 Pyroxene</> below!\n\n<h>What's new</>\n\n  - <b>Koharu's ultimate:</> <i>Death Penalty Revoked!</> Allies near her can't drop below 10% HP. Koharu isn't protected, so keep her safe!\n  - <b>Rio rework:</> her hack, invisibility and ultimate were rebuilt for stability.\n  - <b>FFA and TDM</> can now be played on any map except Millennium Expo.\n  - Abilities and ultimates are <b>locked during the countdown</>.\n  - Fire rate should now be consistent with both tap and hold inputs.\n  - <b>Gacha pity:</> a guaranteed SSR every 100 pulls, and the pick-up at 200.\n  - <b>Sora's shop</> and this <b>News Kiosk</> are now in the lobby.\n  - New <b>Background audio</> option in Settings.\n\n<h>Please try</>\n\n  - FFA and TDM on Trinity, Gehenna and Abydos Resort.\n  - Koharu's ultimate and Rio.\n  - Joining a match that's already in progress.\n\nSee you on the battlefield!",
+   "expires": "2026-12-05"
+  },
+  {
+   "id": "2026-12-02-welcome",
+   "title": "Welcome to Aoharu STRIKERS!",
+   "date": "2026-12-02",
+   "author": "arona",
+   "mood": 5,
+   "category": "notice",
+   "pinned": true,
+   "body": "<h>Hello, Sensei!</>\n\nThis is where Arona and Plana will post <b>updates</>, <b>events</> and <i>maintenance</> notices.\n\n  - Pick a post on the left to read it here.\n  - New posts get a little dot until you open them.\n\nSee you on the battlefield!"
+  },
+  {
+   "id": "2026-12-10-v0791",
+   "title": "Pre-Alpha v0.79.1: Small Patch",
+   "date": "2026-12-10",
+   "author": "arona",
+   "mood": 2,
+   "category": "update",
+   "pinned": false,
+   "body": "<h>A quick patch, Sensei!</>\n\nStill not a content drop or a balance test, just a few fixes before the Dec 16 launch. Keep telling me about any <b>crashes</> or <b>disconnects</>!\n\n<h>Iori</>\n\n  - Melee damage lowered from <b>15</> to <b>10</>.\n  - Melee now has its own swing and hit sounds.\n  - Melee no longer plays the flash and sound from her can throw.\n  - Iori can't shoot while swinging, but she can still <b>dash</> or <b>swing again</>.\n\n<h>Bug Fixes</>\n\n  - Fixed player portraits sometimes showing up as white boxes in chat, the scoreboard and the team HUD.\n\nSee you on the battlefield!",
+   "expires": "2026-12-15"
+  }
+ ]
+}
