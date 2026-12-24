@@ -1,0 +1,82 @@
+{
+ "version": 1,
+ "generated": "2026-12-24T01:07:49Z",
+ "posts": [
+  {
+   "id": "2026-12-23-v102-hotfix",
+   "title": "v1.0.2 Hotfix",
+   "date": "2026-12-23",
+   "author": "arona",
+   "mood": 4,
+   "category": "update",
+   "pinned": true,
+   "body": "<h>A quick hotfix, Sensei!</>\n\nSorry for the trouble! Please update your game to get these fixes, and claim <b>600 Pyroxene</> below!\n\n<h>Bug Fixes</>\n\n  - Fixed issue where <b>Nonomi (Christmas)</> couldn't be equipped.\n  - Fixed issue where <b>Yuuka (Poison)</>'s banner wasn't showing up in the banner list.\n  - Fixed issue where the chat overlapped the banners and stopped you from clicking them.\n\nSee you on the battlefield!",
+   "expires": "2026-12-30"
+  },
+  {
+   "id": "2026-12-23-v102",
+   "title": "v1.0.2 Patch Notes",
+   "date": "2026-12-23",
+   "author": "arona",
+   "mood": 4,
+   "category": "update",
+   "pinned": true,
+   "body": "<h>Another round of fixes, Sensei!</>\n\nThis patch is mostly about the bugs you've been reporting since v1.0.1. Please keep telling me about any <b>crashes</> or <b>disconnects</>!\n\nAs a thank you, claim <b>1200 Pyroxene</> below!\n\n<h>New Skin: Nonomi (Christmas)</>\n\n  - She can only be recruited from her <b>rate up banner</>, which runs until <b>Jan 7</>.\n  - Art by @Seniona2021 on Twitter\n\n<h>General Adjustments</>\n\n  - <b>The lobby is now decorated for Christmas!</>\n  - <b>Your team's spawn zone now clears debuffs</> like Rio's hack, stun, Fear and burn, so it's harder to get spawn camped.\n  - <b>Bullets now pass through dodging students</> and hit whatever is behind them. This applies to Asuna's slide and Koharu's Shift ability.\n\n<h>Nonomi</>\n\n  - Her shots now start <b>perfectly accurate</> and spread out to their usual amount over <b>1.5 seconds</> of firing.\n  - <i>Golden Card Delivery</> can now be <b>held to aim</>. A marker shows where the crate will land, and it drops when you let go.\n  - Her crate now lands <b>30% faster</>.\n\n<h>Student Fixes</>\n\n  - <b>Aru:</> <i>Bank Shot</> now fires from her body instead of her gun, so her aiming animation no longer moves the shot or its marker.\n  - <b>Kayoko:</> Fixed issue where <i>Fear Shot</> would sometimes do nothing.\n  - <b>Mine:</> Fixed her ultimate sometimes continuing after she dies.\n  - <b>Ichika:</> Fixed her mobs spawning inside walls and staying around after a round ends.\n  - <b>Iori:</> Fixed her can hitting or being blocked by a teammate's mobs.\n  - <b>Hoshino</> and <b>Iori:</> Fixed some animations not playing correctly.\n\n<h>Bug Fixes</>\n\n  - Fixed issue where falling under the map wouldn't kill you.\n  - Fixed issue where you couldn't change students between rounds.\n  - Possibly fixed the camera getting stuck on a teammate after spectating. Please tell me if it still happens!\n  - Fixed F1 showing your own student's info instead of the one you're spectating.\n  - Fixed speech bubbles giving away invisible players.\n  - Fixed your last used skin sometimes being applied to the wrong student.\n  - Fixed Yuuka (Poison)'s outline staying on other skins in the menu.\n  - Fixed the Now Playing music popup still blocking clicks in menus.\n  - Fixed the reload emoji not showing for <b>Hoshino</>, <b>Atsuko</>, <b>Hina</> and <b>Ichika</>.\n  - Fixed the reload emoji getting stuck on screen after some abilities.\n\nSee you on the battlefield!",
+   "expires": "2026-12-30"
+  },
+  {
+   "id": "2026-12-13-v080",
+   "title": "Pre-Alpha v0.80: Stability Test",
+   "date": "2026-12-13",
+   "author": "arona",
+   "mood": 4,
+   "category": "update",
+   "pinned": true,
+   "body": "<h>One last test before launch, Sensei!</>\n\nLaunch is on <b>Dec 16</>, so this is my final check. Please tell me about any <b>crashes</> or <b>disconnects</>!\n\nAs a thank you, claim <b>1200 Pyroxene</> below!\n\n<h>Hoshino</>\n\n  - <b>New ultimate!</> Hoshino plants her feet and unloads a <b>6-shot burst</> from her shotgun.\n  - Each shot does <b>1.5x damage</> and knocks enemies back.\n  - She gains a <b>75 overshield</> that slowly fades after the burst.\n  - Her Guard stays <b>raised</> for the whole burst, but she moves slower and can't roll, reload or swap to her pistol until it ends.\n\n\n<h>Bug Fixes</>\n\n  - Iori's deflected projectiles now have a yellow flash.\n  - Fixed a small issue with the skin preview window\n  - Fixed bug where Hoshino's breach shots sometimes used incorrect VFX\n\nSee you on the battlefield!",
+   "expires": "2026-12-15"
+  },
+  {
+   "id": "2026-12-09-v079",
+   "title": "Pre-Alpha v0.79: Stability Test",
+   "date": "2026-12-09",
+   "author": "arona",
+   "mood": 4,
+   "category": "update",
+   "pinned": true,
+   "body": "<h>Another test, Sensei!</>\n\nThis isn't a content drop or a balance test. We're still checking stability before the Dec 16 launch, so please tell me about any <b>crashes</> or <b>disconnects</>!\n\nAs a thank you, claim <b>1200 Pyroxene</> below!\n\n<h>Iori</>\n\n  - <b>New: Melee.</> Press E while her can is on cooldown to swing her gun. It does a little damage and knockback to anyone it hits.\n  - Time it right to <b>deflect projectiles</> (anything that isn't a bullet or laser)!\n\n<h>Rio</>\n\n  - Her hack (E) is now a <b>tap</> instead of a hold.\n\n<h>Kayoko &amp; Asuna</>\n\n  - Kayoko's <i>Fear Shot</> and Asuna's <i>Found You!</> now have their own tracer colours (purple and red).\n  - Adjusted the shot timing on both of them.\n\n<h>New Skin: Hoshino (Young)</>\n\nAvailable in the shop and the gacha pool!\n\n<h>Cosmetics</>\n\n  - <b>110 new profile titles.</>\n\n<h>Bug Fixes</>\n\n  - Fixed sometimes getting stuck unable to shoot or use abilities after being interrupted.\n\nSee you on the battlefield!",
+   "expires": "2026-12-15"
+  },
+  {
+   "id": "2026-12-03-stability-test",
+   "title": "Pre-Alpha v0.77: Stability Test",
+   "date": "2026-12-03",
+   "author": "arona",
+   "mood": 3,
+   "category": "update",
+   "pinned": true,
+   "body": "<h>Thank you for helping, Sensei!</>\n\nThis is a short test, one day at most, to make sure everything holds up before launch. Please tell me about any <b>crashes</>, <b>disconnects</>, or missing textures and sounds!\n\nAs a thank you, claim <b>1200 Pyroxene</> below!\n\n<h>What's new</>\n\n  - <b>Koharu's ultimate:</> <i>Death Penalty Revoked!</> Allies near her can't drop below 10% HP. Koharu isn't protected, so keep her safe!\n  - <b>Rio rework:</> her hack, invisibility and ultimate were rebuilt for stability.\n  - <b>FFA and TDM</> can now be played on any map except Millennium Expo.\n  - Abilities and ultimates are <b>locked during the countdown</>.\n  - Fire rate should now be consistent with both tap and hold inputs.\n  - <b>Gacha pity:</> a guaranteed SSR every 100 pulls, and the pick-up at 200.\n  - <b>Sora's shop</> and this <b>News Kiosk</> are now in the lobby.\n  - New <b>Background audio</> option in Settings.\n\n<h>Please try</>\n\n  - FFA and TDM on Trinity, Gehenna and Abydos Resort.\n  - Koharu's ultimate and Rio.\n  - Joining a match that's already in progress.\n\nSee you on the battlefield!",
+   "expires": "2026-12-05"
+  },
+  {
+   "id": "2026-12-02-welcome",
+   "title": "Welcome to Aoharu STRIKERS!",
+   "date": "2026-12-02",
+   "author": "arona",
+   "mood": 5,
+   "category": "notice",
+   "pinned": true,
+   "body": "<h>Hello, Sensei!</>\n\nThis is where Arona and Plana will post <b>updates</>, <b>events</> and <i>maintenance</> notices.\n\n  - Pick a post on the left to read it here.\n  - New posts get a little dot until you open them.\n\nSee you on the battlefield!"
+  },
+  {
+   "id": "2026-12-10-v0791",
+   "title": "Pre-Alpha v0.79.1: Small Patch",
+   "date": "2026-12-10",
+   "author": "arona",
+   "mood": 2,
+   "category": "update",
+   "pinned": false,
+   "body": "<h>A quick patch, Sensei!</>\n\nStill not a content drop or a balance test, just a few fixes before the Dec 16 launch. Keep telling me about any <b>crashes</> or <b>disconnects</>!\n\n<h>Iori</>\n\n  - Melee damage lowered from <b>15</> to <b>10</>.\n  - Melee now has its own swing and hit sounds.\n  - Melee no longer plays the flash and sound from her can throw.\n  - Iori can't shoot while swinging, but she can still <b>dash</> or <b>swing again</>.\n\n<h>Bug Fixes</>\n\n  - Fixed player portraits sometimes showing up as white boxes in chat, the scoreboard and the team HUD.\n\nSee you on the battlefield!",
+   "expires": "2026-12-15"
+  }
+ ]
+}
